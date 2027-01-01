@@ -3,13 +3,13 @@
   <channel>
     <title>Sonara</title>
     <item>
-      <title>0.1.1</title>
-      <pubDate>Fri, 01 Jan 2027 03:37:46 +0000</pubDate>
-      <sparkle:version>0.1.1</sparkle:version>
-      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <title>0.1.2</title>
+      <pubDate>Fri, 01 Jan 2027 13:05:12 +0000</pubDate>
+      <sparkle:version>0.1.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/tahakcbg/homebrew-tap/releases/download/v0.1.1/Sonara.zip" type="application/octet-stream" sparkle:edSignature="/fd86qQxmUkpCz9WOpFjMrYxejHUR3wrWIDeot59hI9o192rYro7raVVsCiEqtTzVyZrEOP7wQUM/bjX33qJCg==" length="9657815"/>
+      <enclosure url="https://github.com/tahakcbg/homebrew-tap/releases/download/v0.1.2/Sonara.zip" type="application/octet-stream" sparkle:edSignature="IXxt+EhrkKec+rIxQ2SBwqbL/wBohJox1G5WvEGq7+eXMfAmKR8vcbkBckO2KeHedIWdUavjurUJI5kGQpHpBg==" length="9660023"/>
     </item>
   </channel>
 </rss>
