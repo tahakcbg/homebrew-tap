@@ -1,6 +1,6 @@
 cask "sonara" do
-  version "0.1.1"
-  sha256 "31eb48b456190247b9850bcb5a2346746b4b9a3397d1833c2f50f720da94adaa"
+  version "0.1.2"
+  sha256 "18aed53b31f19ca15443f1a8f2dbb30b11bbe88ce06415a56dcfc984591748bd"
 
   url "https://github.com/tahakcbg/homebrew-tap/releases/download/v#{version}/Sonara.zip"
   name "Sonara"
